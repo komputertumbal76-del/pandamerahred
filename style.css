@@ -1,0 +1,57 @@
+html, body {
+	height: 100vh;
+	margin: 0;
+	padding: 0;
+}
+
+table{
+	table-layout:  flex;
+	padding: 5px;
+	margin: 5px;
+}
+h1{
+	font-family: luckiestguy;
+	color: orangered;
+	font-size: 70px;
+	text-align: center;
+}
+body{
+	background-color: lightpink;
+}
+p{
+	font-family: pacifico;
+	color:#426;
+	font-size: 30px;
+	text-align: center;
+}
+ul{
+	display: flex;
+	list-style: none;
+	gap: 220px;
+	margin: 2;
+	padding: 2;
+	align-content: right;
+}
+ul li{
+	font-family: Magento;
+	font-size: 40px;
+	font-style: bold;
+	color: darkcyan;
+	align-content: center;
+}
+nav{
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	list-style-type: none; /* Menghapus bullet point */
+	padding: 0;
+}
+nav a{
+	text-decoration: none; /* Menghapus garis bawah default */
+	color: #333;
+	font-family: Arial, sans-serif;
+	font-size: 18px;
+	padding: 5px;
+	position: relative;
+	transition: color 0.3s ease; /* Transisi halus untuk perubahan warna */
+}
